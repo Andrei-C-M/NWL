@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North Web Labs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <!-- Left Column -->
+      <div class="left">
+        <!-- Logo -->
+        <div class="logo">
+          <img src="./assets/logo.png" alt="North Web Labs Logo" />
+        </div>
+
+        <!-- Contact Button + Text -->
+        <div class="button-block">
+          <a href="#social" class="btn-contact">CONTACT US</a>
+          <p class="btn-description">
+            Get to know us and let’s build something that lasts
+          </p>
+        </div>
+
+        <!-- Designed By Button + Text -->
+        <div class="button-block">
+          <a href="#portfolio" class="btn-contact">DESIGNED BY NWL</a>
+          <p class="btn-description">
+            Check out our previous projects and see what our clients had to say
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="right">
+        <h1 class="title">WEBSITE DESIGN</h1>
+        <h1 class="title">AND DEVELOPMENT</h1>
+        <h2 class="subtitlegray">REDESIGN</h2>
+        <h2 class="subtitlelight">BRANDING</h2>
+
+        <hr>
+
+        <p class="description">
+          North Web Labs is a web development company based in rural Sweden, specializing in websites, mobile apps, and branding.
+          We don’t just build digital experiences — we craft solutions that stand the test of time.
+        </p>
+        <br>
+        <p class="description">
+          A year from now, when you look back, you’ll know this was the best investment you ever made.
+        </p>
+      </div>
+    </div>
+  </section>
+    <section class="values">
+        <div class="container-values">
+            <div class="line"></div>
+            <h3>Our values</h3>
+        </div>
+    </section>
+  <section class="subvalues">
+        <div class="stat-box">
+            <div class="number">1</div>
+            <div class="stat-text">
+                <h5>LONG-TREM PARTNERSHIP</h5>
+                <p>We’re not just here to launch your project, we’re here for the long haul. Our goal is to build relationships that grow and evolve alongside your business.</p>
+            </div>
+        </div>
+
+        <div class="stat-box">
+            <div class="number">2</div>
+            <div class="stat-text">
+                <h5>DRIVEN BY PASSION</h5>
+                <p>We love what we do. We like clean code, clear design, and smart decisions. We believe in solving complex problems with elegant, user-focused solutions.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="stat-box">
+            <div class="number">3</div>
+            <div class="stat-text">
+                <h5>ROOTED IN RELIABILITY</h5>
+                <p>We’re not just Based in rural Sweden, we bring a grounded, dependable work ethic to everything we do. You can count on us to deliver - on time, and on point.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+      <section class="values">
+        <div class="container-values">
+            <div class="line"></div>
+            <h3>How it works</h3>
+        </div>
+    </section>
+    <section class="howitworks">
+        <div class="container-how">
+            <h1 class="title">OUR PROCESS</h1>
+            <h2 class="subtitlegray">FROM IDEA TO LAUNCH</h2>
+            <div class="stat-text">
+                <h5>1. DISCOVERY AND PLANNING</h5>
+                <p>We start with a conversation. We get to know your goals, audience, and vision. Then we map out a plan - clear steps, realistic timelines, and what success looks like for you.</p>
+                <div class="spacer"></div>
+                <h5>2. DESIGN AND FEEDBACK</h5>
+                <p>We craft a design that fits your brand and speaks to your users. You’ll get regular previews and updates, so nothing comes as a surprise. We listen, adjust, and improve - together.</p>
+                <div class="spacer"></div>
+                <h5>3. BUILD AND TEST</h5>
+                <p>Once design is approved, we bring it to life with clean, scalable code. We test everything - on every screen size and browser - so your users get a smooth experience from day one.</p>
+                <div class="spacer"></div>
+                <h5>4. LAUNCH AND SUPPORT</h5>
+                <p>After launch, we’re still here. We help with updates, optimizations, and anything else you need to grow. You get a reliable partner, not just a project delivery.</p>
+            </div>
+        </div>
+    </section>
+    <section class="values">
+        <div class="container-values">
+            <div class="line"></div>
+            <h3>Portofolio</h3>
+        </div>
+    </section>
+    <section id="portfolio" class="portofolio">
+        <h2 class="title">CHECK OUT OUR WORK</h2>
+        <div class="stat-text">
+                <h5>UX/UI design and logo design</h5>
+                <div class="spacer"></div>
+    </section>
+    <section class="gallery">
+        <div class="grid">
+            <img src="./assets/Gbg old.jpg" alt="Before Goteborg">
+            <img src="./assets/Gbg new.jpg" alt="After Goteborg">
+            <img src="./assets/PM old.jpg" alt="logo old">
+            <img src="./assets/PM new.jpg" alt="logo new">
+        </div>
+    </section>
+    <div class="overlay" id="overlay">
+        <span class="close" id="close">&times;</span>
+        <img class="overlay-img" id="overlay-img" src="" alt="">
+    </div>
+    <!--  JavaScript for overlay functionality -->
+    <script>
+        const images = document.querySelectorAll('.grid img');
+        const overlay = document.getElementById('overlay');
+        const overlayImg = document.getElementById('overlay-img');
+        const closeBtn = document.getElementById('close');
+
+        images.forEach(img => {
+            img.addEventListener('click', () => {
+                overlay.style.display = 'flex';
+                overlayImg.src = img.src;   // show clicked image
+                overlayImg.alt = img.alt;
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            overlay.style.display = 'none';
+        });
+
+        // Close overlay when clicking outside the image
+        overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+            overlay.style.display = 'none';
+            }
+        });
+    </script>
+    <section id="social" class="socials">
+        <div class="container-values">
+            <div class="line"></div>
+            <h3>Contact us</h3>
+        </div>
+        <div class="social-links">
+            <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/vector.png" alt="Email Icon" class="social-icon">
+            </a>
+            <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/instagram.png" alt="Instagram Icon" class="social-icon">
+            </a>
+            <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/Facebook.png" alt="Facebook Icon" class="social-icon">
+            </a>
+            <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/bluesky.png" alt="Bluesky Icon" class="social-icon">
+            </a>
+            <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+                <img src="./assets/LinkedIn.png" alt="LinkedIn Icon" class="social-icon">
+            </a>
+        </div>
+    <footer class="footer">
+        <p>&copy; 2025 North Web Labs. All rights reserved.</p>
+    </footer>
+</body>
+</html>
